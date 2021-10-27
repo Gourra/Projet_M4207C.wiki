@@ -13,3 +13,5 @@ https://fr.scribd.com/document/457063526/RMI
 
 Oracle : 
 https://docs.oracle.com/javase/tutorial/rmi/ :+1: 👍🙈🇻🇬
+
+http://raphaello.univ-fcomte.fr/JavaReseau/RMI/RMI.htm
