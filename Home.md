@@ -12,4 +12,4 @@ https://jmdoudoux.developpez.com/cours/developpons/java/chap-rmi.php
 https://fr.scribd.com/document/457063526/RMI
 
 Oracle : 
-https://docs.oracle.com/javase/tutorial/rmi/ :+1: 
+https://docs.oracle.com/javase/tutorial/rmi/ :+1: 👍🙈
