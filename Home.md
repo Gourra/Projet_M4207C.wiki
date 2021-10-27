@@ -8,3 +8,5 @@ Tout dans une seule liste et une sortes de "grep" comme des porcs sur le capteur
 
 
 https://jmdoudoux.developpez.com/cours/developpons/java/chap-rmi.php
+
+https://fr.scribd.com/document/457063526/RMI
